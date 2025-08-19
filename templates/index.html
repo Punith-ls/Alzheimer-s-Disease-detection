@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Alzheimer's Detection</title>
+</head>
+<body>
+    <h2>Alzheimer's Disease Prediction</h2>
+    <form action="/predict" method="post">
+        <label>Age:</label><br>
+        <input type="text" name="Age" placeholder="e.g. 70" required><br><br>
+
+        <label>MMSE Score:</label><br>
+        <input type="text" name="MMSE" placeholder="e.g. 28" required><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+
+    {% if prediction_text %}
+        <h3>{{ prediction_text }}</h3>
+    {% endif %}
+</body>
+</html>
